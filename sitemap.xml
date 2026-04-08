@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Executive Leadership -->
+    <url>
+        <loc>https://company.com/ceo</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>1.0</priority>
+        <role>CEO</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/cfo</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.9</priority>
+        <role>CFO</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/coo</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.9</priority>
+        <role>COO</role>
+    </url>
+
+    <!-- Departments -->
+    <url>
+        <loc>https://company.com/hr</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.8</priority>
+        <role>Head of HR</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/it</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.8</priority>
+        <role>Head of IT</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/marketing</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.8</priority>
+        <role>Head of Marketing</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/finance</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.8</priority>
+        <role>Head of Finance</role>
+    </url>
+
+    <!-- Sub-Departments (Example under IT) -->
+    <url>
+        <loc>https://company.com/it/software</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.7</priority>
+        <role>Software Development Manager</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/it/infra</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.7</priority>
+        <role>Infrastructure Manager</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/it/support</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.7</priority>
+        <role>IT Support Manager</role>
+    </url>
+
+    <!-- Teams under Software -->
+    <url>
+        <loc>https://company.com/it/software/backend</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.6</priority>
+        <role>Backend Team Lead</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/it/software/frontend</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.6</priority>
+        <role>Frontend Team Lead</role>
+    </url>
+
+    <url>
+        <loc>https://company.com/it/software/qa</loc>
+        <lastmod>2026-04-07</lastmod>
+        <priority>0.6</priority>
+        <role>QA Team Lead</role>
+    </url>
+
+</urlset>
